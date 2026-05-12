@@ -1,0 +1,141 @@
+[
+  {
+    "id": "1",
+    "slug": "iiif150-air3s-tablet",
+    "name": "IIIF150 Air3S Tablet",
+    "price": 2499,
+    "originalPrice": 2999,
+    "category": "isp",
+    "description": "The IIIF150 Air3S is a rugged, high-performance Android tablet designed for field workers and outdoor professionals. Featuring a durable shell, long battery life, and fast 5G connectivity, it's perfect for ISP technicians and solar installers working across South Africa.",
+    "shortDescription": "Rugged 5G Android tablet for field professionals",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&q=80",
+    "stock": 15,
+    "featured": true,
+    "badge": "Popular",
+    "specs": {
+      "Display": "10.1\" FHD+",
+      "Processor": "MediaTek Dimensity 700",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Battery": "8000mAh",
+      "Connectivity": "5G/4G/WiFi/Bluetooth",
+      "Camera": "13MP rear, 8MP front",
+      "Durability": "IP68 Water/Dust Resistant"
+    },
+    "createdAt": "2025-01-15T08:00:00Z"
+  },
+  {
+    "id": "2",
+    "slug": "c-data-gpon-onu-fd514",
+    "name": "C-DATA GPON ONU FD514",
+    "price": 899,
+    "category": "telecom",
+    "description": "The C-DATA FD514 is a high-performance GPON optical network unit (ONU) for fiber-to-the-home (FTTH) deployments. It delivers reliable gigabit connectivity for homes and small businesses, supporting VOIP and CATV passthrough.",
+    "shortDescription": "High-speed GPON fiber optic terminal",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
+    "stock": 30,
+    "featured": true,
+    "badge": "Best Seller",
+    "specs": {
+      "Standard": "ITU-T G.984.x GPON",
+      "Downstream": "2.5Gbps",
+      "Upstream": "1.25Gbps",
+      "Ports": "4x GE LAN, 1x CATV",
+      "WiFi": "802.11b/g/n 2.4GHz",
+      "VOIP": "2x FXS ports",
+      "Management": "OMCI/TR069",
+      "Dimension": "180x130x33mm"
+    },
+    "createdAt": "2025-01-15T08:00:00Z"
+  },
+  {
+    "id": "3",
+    "slug": "solar-panel-400w",
+    "name": "Solar Panel 400W Mono PERC",
+    "price": 3499,
+    "category": "solar",
+    "description": "Premium 400W monocrystalline PERC solar panel with high efficiency and durability. Ideal for residential and commercial solar installations across South Africa. Features anti-reflective coating and withstands extreme weather conditions.",
+    "shortDescription": "400W monocrystalline solar panel",
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a267?w=600&q=80",
+    "stock": 20,
+    "featured": true,
+    "badge": "Solar",
+    "specs": {
+      "Power": "400W",
+      "Type": "Monocrystalline PERC",
+      "Efficiency": "20.5%",
+      "Dimensions": "1755x1038x35mm",
+      "Weight": "21kg",
+      "Warranty": "25 years linear",
+      "Connector": "MC4 compatible",
+      "Temperature": "-40°C to +85°C"
+    },
+    "createdAt": "2025-01-15T08:00:00Z"
+  },
+  {
+    "id": "4",
+    "slug": "hybrid-solar-inverter-5kw",
+    "name": "Hybrid Solar Inverter 5kW",
+    "price": 8999,
+    "category": "solar",
+    "description": "5kW hybrid solar inverter with built-in MPPT charge controller. Supports solar grid, battery storage, and generator input. Ideal for backup power and off-grid solar systems.",
+    "shortDescription": "5kW hybrid inverter with MPPT",
+    "image": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=600&q=80",
+    "stock": 8,
+    "badge": "Premium",
+    "specs": {
+      "Power": "5kW",
+      "Input": "PV max 500V, 20A",
+      "MPPT": "Built-in 99% efficiency",
+      "Battery": "48V DC support",
+      "Output": "230V AC 50Hz",
+      "Display": "LCD + WiFi monitoring",
+      "Protection": "OVP, UCP, OCP, SCP",
+      "Warranty": "5 years"
+    },
+    "createdAt": "2025-01-15T08:00:00Z"
+  },
+  {
+    "id": "5",
+    "slug": "gpON-sfp-module",
+    "name": "GPON SFP Module SC/PC",
+    "price": 450,
+    "category": "telecom",
+    "description": "Class B+ GPON SFP module with SC/PC connector. Compatible with major OLT platforms including Huawei, ZTE, and FiberHome. Supports up to 20km fiber reach.",
+    "shortDescription": "GPON SFP module 20km reach",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
+    "stock": 50,
+    "specs": {
+      "Standard": "ITU-T G.984.2 Class B+",
+      "Wavelength": "TX 1310nm / RX 1490nm",
+      "Data Rate": "1.25Gbps TX, 2.5Gbps RX",
+      "Connector": "SC/PC",
+      "Distance": "20km",
+      "Temperature": "-40°C to +85°C",
+      "Compatibility": "Huawei, ZTE, FiberHome"
+    },
+    "createdAt": "2025-01-15T08:00:00Z"
+  },
+  {
+    "id": "6",
+    "slug": "outdoor-access-point-ax1800",
+    "name": "Outdoor WiFi AP AX1800",
+    "price": 1299,
+    "category": "isp",
+    "description": "Weatherproof outdoor WiFi 6 access point with 1800Mbps dual-band performance. IP67 rated for harsh environments, ideal for hotspot zones, campuses, and outdoor ISP deployments.",
+    "shortDescription": "WiFi 6 outdoor AP - IP67 rated",
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb8a8?w=600&q=80",
+    "stock": 25,
+    "specs": {
+      "Standard": "WiFi 6 (802.11ax)",
+      "Speed": "AX1800 (1200+600 Mbps)",
+      "Bands": "Dual-band 2.4/5GHz",
+      "Ports": "2.5G PoE",
+      "Antenna": "5dBi integrated",
+      "Rating": "IP67 weatherproof",
+      "Users": "256 concurrent",
+      "Management": "Cloud/APP"
+    },
+    "createdAt": "2025-01-15T08:00:00Z"
+  }
+]
